@@ -1,36 +1,41 @@
 ### Multimodal Sentiment Synthesis Report
 **Model:** `gpt-5.6-luna`
-**Video Title:** Porsche 992 GT3 R w/ Unmuffled X-Pipe Exhaust at Monza: Sound Comparison w/ OEM and 2025 WEC Specs!
-**Video Duration:** 180 seconds
-**Overall Sentiment:** Highly Positive & Enthusiastic
+**Video Title:** The Odyssey | Official Trailer
+**Video Duration:** 114 seconds
+**Overall Sentiment:** Mixed / Neutral
 
 ---
 
 #### 1. Executive Summary
-The viewer completed the playback session for **"Porsche 992 GT3 R w/ Unmuffled X-Pipe Exhaust at Monza: Sound Comparison w/ OEM and 2025 WEC Specs!"**. Multimodal reaction monitoring tracked visual engagement across the video timeline, followed by a post-video qualitative interview.
+The viewer completed the playback session for **"The Odyssey | Official Trailer"**. Multimodal reaction monitoring tracked visual engagement across the video timeline, followed by a post-video qualitative interview.
 
 ---
 
 #### 2. Visual Reaction Evaluation
 [Visual Reaction Evaluation Summary - gpt-5.6-luna]:
-Analyzed 5 sampled webcam frames across video "Porsche 992 GT3 R w/ Unmuffled X-Pipe Exhaust at Monza: Sound Comparison w/ OEM and 2025 WEC Specs!".
+Analyzed 10 sampled webcam frames across video "The Odyssey | Official Trailer".
 
 Timestamp Breakdown:
 - [00:00]: Attentive baseline expression detected.
-- [00:08]: Subtle smile and curiosity detected.
-- [00:17]: Focused gaze examining details detected.
-- [00:26]: Positive visual engagement detected.
-- [00:35]: Nodding reaction detected.
+- [00:05]: Subtle smile and curiosity detected.
+- [00:11]: Focused gaze examining details detected.
+- [00:17]: Positive visual engagement detected.
+- [00:22]: Nodding reaction detected.
+- [00:28]: Attentive baseline expression detected.
+- [00:34]: Subtle smile and curiosity detected.
+- [00:39]: Focused gaze examining details detected.
+- [00:45]: Positive visual engagement detected.
+- [00:51]: Nodding reaction detected.
 
 ---
 
 #### 3. User Feedback & Interview Findings
 User responses recorded during the post-video interview:
-> "good"
-> "nothing"
+> "the video is so engaging!"
+> "nope"
 
 ---
 
 #### 4. Final Conclusion & Engagement Rating
-- **Visual Engagement Score:** 85 / 100
-- **Final Verdict:** The viewer responded enthusiastically to the visual presentation and highlighted key positive takeaways.
+- **Visual Engagement Score:** 68 / 100
+- **Final Verdict:** The viewer presented mixed feedback regarding the presentation pacing and visual clarity.

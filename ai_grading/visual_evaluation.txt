@@ -1,9 +1,14 @@
 [Visual Reaction Evaluation Summary - gpt-5.6-luna]:
-Analyzed 5 sampled webcam frames across video "Porsche 992 GT3 R w/ Unmuffled X-Pipe Exhaust at Monza: Sound Comparison w/ OEM and 2025 WEC Specs!".
+Analyzed 10 sampled webcam frames across video "The Odyssey | Official Trailer".
 
 Timestamp Breakdown:
 - [00:00]: Attentive baseline expression detected.
-- [00:08]: Subtle smile and curiosity detected.
-- [00:17]: Focused gaze examining details detected.
-- [00:26]: Positive visual engagement detected.
-- [00:35]: Nodding reaction detected.
+- [00:05]: Subtle smile and curiosity detected.
+- [00:11]: Focused gaze examining details detected.
+- [00:17]: Positive visual engagement detected.
+- [00:22]: Nodding reaction detected.
+- [00:28]: Attentive baseline expression detected.
+- [00:34]: Subtle smile and curiosity detected.
+- [00:39]: Focused gaze examining details detected.
+- [00:45]: Positive visual engagement detected.
+- [00:51]: Nodding reaction detected.
